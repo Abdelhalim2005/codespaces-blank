@@ -22,3 +22,14 @@ print(f"Hi {name} from {town}!")
 age = int(input("Enter your age: "))
 age = int(input("Enter your age: "))
 print(f"Next year you will be {age + 1}.")
+
+a = 17
+b = 5
+
+print("a + b =", a + b)
+print("a - b =", a - b)
+print("a * b =", a * b)
+print("a / b =", a / b)
+print("a // b =", a // b)
+print("a % b =", a % b)
+print("a ** b =", a ** b)
